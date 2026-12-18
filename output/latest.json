@@ -1,10 +1,10 @@
 {
-  "as_of_date": "2026-12-17",
-  "generated_at_taipei": "2026-12-18T10:28:06+08:00",
+  "as_of_date": "2026-12-18",
+  "generated_at_taipei": "2026-12-18T17:47:53+08:00",
   "timezone": "Asia/Taipei",
   "number_of_expirations": 9,
-  "minimum_dte": 1.0,
-  "maximum_dte": 273.0,
+  "minimum_dte": 5.0,
+  "maximum_dte": 272.0,
   "risk_free_rate": 0.01,
   "official_index": false,
   "exclude_quote_when": "ask - bid > 50 points AND ask > 10 * bid"
